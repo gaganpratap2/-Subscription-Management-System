@@ -23,8 +23,11 @@ const userSchema = new mongoose.Schema({
         type : String,
         require : [true , 'User password is required'],
         minLength : 6,
-        maxLength : 25
+        maxLength : 80
     }
 } , {timestamps : true})
 
 const User = mongoose.model('User' , userSchema);
+
+export default User;
+
